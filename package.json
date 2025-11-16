@@ -1,0 +1,8 @@
+{
+  "name": "line-fortune-bot",
+  "version": "1.0.0",
+  "dependencies": {
+    "@line/bot-sdk": "^7.5.0",
+    "axios": "^1.4.0"
+  }
+}
